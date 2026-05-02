@@ -1,0 +1,26 @@
+{
+    "id": "213F16C5",
+    "path": "~/Code/quick_er/main.R",
+    "project_path": "main.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1777702497871.0,
+    "source_on_save": true,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "308,26",
+        "scrollLine": "277"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1777703668,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1777703668804,
+    "read_only": false,
+    "read_only_alternatives": []
+}

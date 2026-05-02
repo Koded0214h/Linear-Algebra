@@ -1,0 +1,7 @@
+y_data <- 2.1 + 0.8 * x_data - 0.05 * x_data^2 + rnorm(15, 0, 0.4)
+cat(strrep("═", 64), "\n")
+library(MASS)       # for fractions display
+suppressPackageStartupMessages({
+library(matlib)
+library(MASS)       # for fractions display
+})

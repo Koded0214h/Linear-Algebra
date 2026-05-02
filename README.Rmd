@@ -1,0 +1,61 @@
+# LinSolve — Linear Systems Analysis Toolkit
+
+A dual-implementation linear algebra analysis toolkit built in both **Python (NumPy)** and **R (matlib)**, covering five core topics in applied linear algebra.
+
+Designed for teaching and demonstration purposes — every operation is verbose and traceable, not just a black-box function call.
+
+---
+
+## Topics Covered
+
+| Topic | Python | R (matlib) |
+|---|---|---|
+| Gaussian Elimination (with steps) | Custom implementation + pivoting | `gaussianElimination(verbose=TRUE, fractions=TRUE)` |
+| LU Decomposition | Manual Doolittle method | `LU(A)` |
+| Matrix Inverse | `np.linalg.inv()` | `Inverse(A, verbose=TRUE)` |
+| Eigenanalysis | `np.linalg.eig()` + validation | `eigen()` + trace/det checks |
+| Condition Number & Stability | `np.linalg.cond()` + classification | `kappa(A, exact=TRUE)` |
+| Least Squares Regression | Normal equations from scratch | Normal equations via `solve(X'X, X'y)` |
+| Visualization Dashboard | 5-panel matplotlib figure | 5-panel base R graphics figure |
+
+---
+
+## Problem: 3-Variable Linear System
+
+```
+ 2x +  y -  z =  8
+-3x -  y + 2z = -11
+-2x +  y + 2z = -3
+```
+
+**Solution:** `x = 2, y = 3, z = -1`
+
+---
+
+## Output
+
+Both scripts produce:
+- Full console output with step-by-step working
+- A multi-panel analysis dashboard (PNG) covering all five topics
+
+---
+
+## Running the Scripts
+
+**Python:**
+```bash
+pip install numpy matplotlib
+python linear_algebra_demo.py
+```
+
+**R:**
+```r
+install.packages("matlib")
+source("linear_algebra_demo.R")
+```
+
+---
+
+## Why Both?
+
+The same mathematical operations are implemented in both languages intentionally — to show how Python's NumPy and R's matlib approach the same problems, and where each ecosystem has natural advantages (e.g. matlib's `verbose=TRUE` and `fractions=TRUE` modes are uniquely useful for pedagogy).
